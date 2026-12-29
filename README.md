@@ -1,5 +1,9 @@
 # Habesha Bites
+## 🌐 Live Demo
 
+Try the live website here:
+
+👉 https://ethiofoodx.vercel.app/
 A premium, responsive Ethiopian-inspired restaurant ordering website built with React and Vite.
 
 ## Features
